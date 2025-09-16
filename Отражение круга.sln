@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Отражение круга", "Отражение круга\Отражение круга.csproj", "{70E90708-11FA-47C0-B771-C3477B3CCD94}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{70E90708-11FA-47C0-B771-C3477B3CCD94}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70E90708-11FA-47C0-B771-C3477B3CCD94}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70E90708-11FA-47C0-B771-C3477B3CCD94}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70E90708-11FA-47C0-B771-C3477B3CCD94}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B659E23-9052-49AC-9D29-AE23713AB053}
+	EndGlobalSection
+EndGlobal
